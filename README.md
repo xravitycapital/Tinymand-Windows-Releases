@@ -2,7 +2,7 @@
 
 从系统托盘启动常用脚本、应用和本地服务。支持多个工作空间、按键排序、顺序工作流、结果定位、配置备份和脚本迁移修复。
 
-**[下载 Windows 11 x64 便携版 0.1.1 · 76.5 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.1.1/Tinymand-0.1.1-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.1.1/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
+**[下载 Windows 11 x64 便携版 0.2.0 · 76.7 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/Tinymand-0.2.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
 
 ## Windows 下载与签名说明 · Download and signing
 
@@ -12,6 +12,20 @@
 - 如 Microsoft Defender 检测到威胁或隔离文件，请停止运行并查看[保护历史记录](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app)。请保留系统防护，不要添加排除项。若有疑问，可在本仓库反馈版本号和脱敏后的提示原文。
 
 **The free portable ZIP contains an unsigned app.** A Microsoft Store edition is in preparation and is not yet available. If certified, Microsoft will sign the Store MSIX at no charge. That signature will not cover ZIP downloads from this site or GitHub. SmartScreen may flag an unknown publisher. Check the source and SHA-256. If Defender detects or quarantines a threat, stop and check Protection History. Keep system protections enabled.
+
+## 发现 AI 工具 · Find AI tools
+
+在首次引导或管理中心选择「发现 AI 工具」，勾选 Codex、Claude Code、DeepSeek Harness、Cursor 或 OpenCode 的本机项目目录，查找 `.bat`、`.cmd` 和 `.ps1`。可以只扫描一次，也可以持续监控新脚本。发现脚本不会自动授权或运行。
+
+对话来源匹配默认关闭。主动勾选并再次确认后，小令才会在本机读取支持的记录，按路径匹配工具。关闭后清除自动匹配结果，保留手动关联。匹配结果仅供参考，打开脚本前请核对内容和依赖。
+
+Choose **Find AI tools** during setup or in the management window. Scan selected local project folders once or watch for new scripts. Discovery never approves or runs a script. Matching scripts to local chat records is off by default and requires a second confirmation. Turning it off clears automatic matches and preserves manual links.
+
+## 找不到托盘星芒？ · Finding the tray icon
+
+先展开任务栏的隐藏图标。也可以按 **Ctrl + Alt + T** 或再次打开同一份 `Tinymand.exe` 唤回窗口。在设置中可「修复托盘图标」，或开启「在任务栏保留管理中心」。
+
+Check the taskbar’s hidden icons, press **Ctrl + Alt + T**, or reopen the same `Tinymand.exe` to bring back the window. In Settings, choose **Restore tray icon** or **Keep the library on the taskbar**.
 
 ## 34 种界面语言 · 34 interface options
 
@@ -25,23 +39,23 @@ The interface follows Windows by default. Choose **Language** during setup, in S
 
 升级先退出旧版，再把新 ZIP 解压到一个单独文件夹。
 
-1. 下载 `Tinymand-0.1.1-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
+1. 下载 `Tinymand-0.2.0-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
 2. 双击 `Tinymand.exe`，选择项目文件夹，或添加单个工具。支持 `.bat`、`.cmd`、`.ps1`。PowerShell 遵循本机执行策略。
 3. 点击系统托盘中的星芒，或按 **Ctrl + Alt + T** 打开遥控器。先核对文件，确认后再点一次才运行。右键点击星芒可打开管理中心或退出。
 
 脚本以当前账号的权限执行，只运行来源可信、内容和依赖已经核实的工具。资料库保存在 `%LOCALAPPDATA%\Tinymand`。配置备份不含脚本，升级前请单独保存脚本文件。
 
-ZIP 的 SHA-256 为 `f0a4e6bd39500269ce0e8c6e92b50b098fda94e79df3499a6cfdbcb55136b901`。可在下载目录中用 PowerShell 核对。
+ZIP 的 SHA-256 为 `1f899e25d1ba53262d77dc9fcdca4684ed6743a875ecfc28901cd7ad5bdaa2dd`。可在下载目录中用 PowerShell 核对。
 
 ```powershell
-Get-FileHash .\Tinymand-0.1.1-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Tinymand-0.2.0-Windows-x64.zip -Algorithm SHA256
 ```
 
 ## Windows 11 x64
 
 Quit the previous version before upgrading.
 
-[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.1.1/Tinymand-0.1.1-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
+[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/Tinymand-0.2.0-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
 
 This repository hosts Windows binaries and documentation. The automatically generated “Source code” archives contain the contents of this distribution repository. Use the Windows ZIP listed above.
 
