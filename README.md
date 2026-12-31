@@ -4,6 +4,10 @@
 
 **[下载 Windows 11 x64 便携版 0.2.0 · 76.7 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/Tinymand-0.2.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
 
+**[Mac 和 Windows 共同讨论区 · Community for Mac & Windows](https://github.com/xravitycapital/Tinymand/discussions)**<br>
+分享你用 AI 做的小工具，或说说你想省下哪一步。提问时请注明 Mac 或 Windows。<br>
+Share a tool you built with AI, ask for help, or tell us what you'd like to automate. Please mention your platform.
+
 ## Windows 下载与签名说明 · Download and signing
 
 **目前可免费下载的是 ZIP 便携版，其中的程序未签名。** 我们正在准备 Microsoft Store 版，计划使用[微软提供的免费 MSIX 签名](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/code-signing-options)。商店版尚未上架。审核通过后，微软的签名只适用于商店分发的包，官网与 GitHub 的直接下载不包含该签名。
