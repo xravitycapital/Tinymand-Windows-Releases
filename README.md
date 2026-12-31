@@ -2,11 +2,19 @@
 
 从系统托盘启动常用脚本、应用和本地服务。支持多个工作空间、按键排序、顺序工作流、结果定位、配置备份和脚本迁移修复。
 
-**[下载 Windows 11 x64 便携版 0.2.0 · 76.7 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/Tinymand-0.2.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
+**[下载 Windows 11 x64 便携版 0.3.0 · 76.7 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.3.0/Tinymand-0.3.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.3.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
 
 **[Mac 和 Windows 共同讨论区 · Community for Mac & Windows](https://github.com/xravitycapital/Tinymand/discussions)**<br>
 分享你用 AI 做的小工具，或说说你想省下哪一步。提问时请注明 Mac 或 Windows。<br>
 Share a tool you built with AI, ask for help, or tell us what you'd like to automate. Please mention your platform.
+
+## 0.3.0 · 上次运行与结果 / Last run and output
+
+按键显示上次运行时间和成败。已配置结果文件时，还会显示「本次生成」「本次更新」或「文件未更新」。管理中心和运行历史可核对运行编号、文件名和文件修改时间。同名文件后来被覆盖，旧记录会标为「文件已变」。旧记录缺少依据时不会补造。升级前请退出旧版并备份配置和脚本。
+
+Each key shows the last run time and outcome separately from the output file. History includes a run ID and observed modification time. If another run replaces the same file, the old entry no longer opens it. Automatic verification uses metadata only. [How to read the labels](https://github.com/xravitycapital/Tinymand/blob/v1.4.0/Docs/RunResults.md)
+
+[中文界面](pad-zh-Hans.png) · [English interface](pad-en.png)
 
 ## Windows 下载与签名说明 · Download and signing
 
@@ -43,23 +51,23 @@ The interface follows Windows by default. Choose **Language** during setup, in S
 
 升级先退出旧版，再把新 ZIP 解压到一个单独文件夹。
 
-1. 下载 `Tinymand-0.2.0-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
+1. 下载 `Tinymand-0.3.0-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
 2. 双击 `Tinymand.exe`，选择项目文件夹，或添加单个工具。支持 `.bat`、`.cmd`、`.ps1`。PowerShell 遵循本机执行策略。
 3. 点击系统托盘中的星芒，或按 **Ctrl + Alt + T** 打开遥控器。先核对文件，确认后再点一次才运行。右键点击星芒可打开管理中心或退出。
 
 脚本以当前账号的权限执行，只运行来源可信、内容和依赖已经核实的工具。资料库保存在 `%LOCALAPPDATA%\Tinymand`。配置备份不含脚本，升级前请单独保存脚本文件。
 
-ZIP 的 SHA-256 为 `1f899e25d1ba53262d77dc9fcdca4684ed6743a875ecfc28901cd7ad5bdaa2dd`。可在下载目录中用 PowerShell 核对。
+ZIP 的 SHA-256 为 `eb40fb75e4f7d488df2ff3cba35240ce554bf5cbd63ac49d3e60a48349aaf9c2`。可在下载目录中用 PowerShell 核对。
 
 ```powershell
-Get-FileHash .\Tinymand-0.2.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Tinymand-0.3.0-Windows-x64.zip -Algorithm SHA256
 ```
 
 ## Windows 11 x64
 
 Quit the previous version before upgrading.
 
-[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.2.0/Tinymand-0.2.0-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
+[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.3.0/Tinymand-0.3.0-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
 
 This repository hosts Windows binaries and documentation. The automatically generated “Source code” archives contain the contents of this distribution repository. Use the Windows ZIP listed above.
 
