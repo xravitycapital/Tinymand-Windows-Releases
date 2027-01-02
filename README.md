@@ -2,19 +2,23 @@
 
 从系统托盘启动常用脚本、应用和本地服务。支持多个工作空间、按键排序、顺序工作流、结果定位、配置备份和脚本迁移修复。
 
-**[下载 Windows 11 x64 便携版 0.4.0 · 76.8 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.4.0/Tinymand-0.4.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.4.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
+**[下载 Windows 11 x64 便携版 0.5.0 · 76.9 MB](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.5.0/Tinymand-0.5.0-Windows-x64.zip)** · [校验文件](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.5.0/SHA256.txt) · [产品主页](https://xravity.xyz/tinymand/#windows) · [Mac 版](https://xravity.xyz/tinymand/#install)
 
 **[Mac 和 Windows 共同讨论区 · Community for Mac & Windows](https://github.com/xravitycapital/Tinymand/discussions)**<br>
 分享你用 AI 做的小工具，或说说你想省下哪一步。提问时请注明 Mac 或 Windows。<br>
 Share a tool you built with AI, ask for help, or tell us what you'd like to automate. Please mention your platform.
 
-## 0.4.0 · 做别的工具 / Make a tool
+## 0.5.0 · 新手引导与批量整理 / Setup and cleanup
 
-托盘星芒 → 做别的工具。描述日常任务，选择 Codex 或 Claude，生成并复制提示词。把做好的脚本或文件夹拖回来，预览导入后先审核，再用样例试运行。
+第一次使用，在托盘星芒点「试用示例（无需 AI）」→「确认并保留按键」→「试运行」。示例统计三行文字，结果应为 3。
 
-当前版本试用成功后，点击「预览分享」。公开内容单独填写，不会自动带上私人需求、日志或脚本。源码需要单独勾选。可在 GitHub 网页确认发布，或连接已登录的 GitHub CLI，从小令里直接发布。试运行会真正执行脚本。请用副本，不要上传个人资料或密钥。
+- 选择「设置 AI」，连接已登录的 Codex CLI、Claude Code、本地模型或 API。发送前可预览，服务商可能收费。生成的工具自动导入待审核，运行需要单独操作。也可继续复制提示词。
+- 在管理中心搜索后点「多选」。可批量加入常用、移出常用、仅移除登记并立即撤销，或核对路径后将脚本移到系统回收站。清理文件前请备份需要保留的脚本。
+- 按工具名称或编号查找运行历史，可以只看失败记录。试运行使用当前用户权限。请使用样例或副本，发布前检查公开内容。
 
-Choose **Make a tool** on the tray pad. Copy an editable prompt into Codex or Claude. Bring the finished script back, review it and test with sample data. Check the public preview. Post on GitHub in your browser or use an authenticated GitHub CLI for direct publishing. Source code is opt-in. [Guide](https://github.com/xravitycapital/Tinymand/blob/v1.5.0/Docs/Make.md)
+Try the offline example, then use **Set up AI** to connect a signed-in assistant, a local model or an API. Review outbound requests and check imported scripts before testing them. Third-party fees may apply. In the library choose **Select** to pin, unpin or remove several tools. Removing entries keeps files and offers immediate undo. Moving scripts to the Recycle Bin changes real files.
+
+[连接指南 · Setup](https://github.com/xravitycapital/Tinymand/blob/v1.6.0/Docs/Connect.md) · [批量整理 · Cleanup](https://github.com/xravitycapital/Tinymand/blob/v1.6.0/Docs/Cleanup.md) · [制作与分享 · Make and share](https://github.com/xravitycapital/Tinymand/blob/v1.6.0/Docs/Make.md)
 
 [制作界面](maker-zh-Hans.png) · [Make a tool](maker-en.png)
 
@@ -22,7 +26,7 @@ Choose **Make a tool** on the tray pad. Copy an editable prompt into Codex or Cl
 
 按键显示上次运行时间和成败。已配置结果文件时，还会显示「本次生成」「本次更新」或「文件未更新」。管理中心和运行历史可核对运行编号、文件名和文件修改时间。同名文件后来被覆盖，旧记录会标为「文件已变」。旧记录缺少依据时不会补造。升级前请退出旧版并备份配置和脚本。
 
-Each key shows the last run time and outcome separately from the output file. History includes a run ID and observed modification time. If another run replaces the same file, the old entry no longer opens it. Automatic verification uses metadata only. [How to read the labels](https://github.com/xravitycapital/Tinymand/blob/v1.5.0/Docs/RunResults.md)
+Each key shows the last run time and outcome separately from the output file. History includes a run ID and observed modification time. If another run replaces the same file, the old entry no longer opens it. Automatic verification uses metadata only. [How to read the labels](https://github.com/xravitycapital/Tinymand/blob/v1.6.0/Docs/RunResults.md)
 
 [中文界面](pad-zh-Hans.png) · [English interface](pad-en.png)
 
@@ -61,23 +65,23 @@ The interface follows Windows by default. Choose **Language** during setup, in S
 
 升级先退出旧版，再把新 ZIP 解压到一个单独文件夹。
 
-1. 下载 `Tinymand-0.4.0-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
+1. 下载 `Tinymand-0.5.0-Windows-x64.zip`，右键选择「全部解压」。程序自带运行库，请保留同目录的文件。
 2. 双击 `Tinymand.exe`，选择项目文件夹，或添加单个工具。支持 `.bat`、`.cmd`、`.ps1`。PowerShell 遵循本机执行策略。
 3. 点击系统托盘中的星芒，或按 **Ctrl + Alt + T** 打开遥控器。先核对文件，确认后再点一次才运行。右键点击星芒可打开管理中心或退出。
 
 脚本以当前账号的权限执行，只运行来源可信、内容和依赖已经核实的工具。资料库保存在 `%LOCALAPPDATA%\Tinymand`。配置备份不含脚本，升级前请单独保存脚本文件。
 
-ZIP 的 SHA-256 为 `d66fb59adbb65dc47fed66c467b3d94b55c06b096b9a179ab44e5cf6789f04f6`。可在下载目录中用 PowerShell 核对。
+ZIP 的 SHA-256 为 `6b82309ae4702a8cb9694dac6fa06e9d72aaf9043cd94d6e27640b2e8242a202`。可在下载目录中用 PowerShell 核对。
 
 ```powershell
-Get-FileHash .\Tinymand-0.4.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Tinymand-0.5.0-Windows-x64.zip -Algorithm SHA256
 ```
 
 ## Windows 11 x64
 
 Quit the previous version before upgrading.
 
-[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.4.0/Tinymand-0.4.0-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
+[Download the portable ZIP](https://github.com/xravitycapital/Tinymand-Windows-Releases/releases/download/v0.5.0/Tinymand-0.5.0-Windows-x64.zip) and extract the entire folder. Launch **Tinymand.exe**, then click the tray star or press **Ctrl + Alt + T**. The app includes its runtime.
 
 This repository hosts Windows binaries and documentation. The automatically generated “Source code” archives contain the contents of this distribution repository. Use the Windows ZIP listed above.
 
